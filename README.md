@@ -1,13 +1,13 @@
 # 👋 Hi there
 
-I'm Phonepaserd Xaysomphone a **UI/UX Designer & Frontend Developer** who loves bridging the gap between design and code. I build aesthetic, user-centric interfaces and am currently evolving into a **Full-stack Developer** to build end-to-end digital solutions.
+I'm Phonepaserd Xaysomphone a **UX/UI Designer & Frontend Developer** who loves bridging the gap between design and code. I build aesthetic, user-centric interfaces and am currently evolving into a **Full-stack Developer** to build end-to-end digital solutions.
 
 
 
 
 # 🚀 Expertise
 
-My journey in the tech world began with a unique blend of necessity and curiosity. While working as a developer, I stepped up to fill a gap in **UI/UX design** for my team. Over the past **2 years**, I have dedicated myself to mastering the art of user-centric design while simultaneously sharpening my development skills. I am deeply passionate about the "craft of building"—transforming a blank canvas in Figma into a living, breathing application.
+My journey in the tech world began with a unique blend of necessity and curiosity. While working as a developer, I stepped up to fill a gap in **UX/UI design** for my team. Over the past **2 years**, I have dedicated myself to mastering the art of user-centric design while simultaneously sharpening my development skills. I am deeply passionate about the "craft of building"—transforming a blank canvas in Figma into a living, breathing application.
 
 Beyond design and code, I value the integrity of the software. I’ve collaborated closely with **Project Managers** to oversee system testing, ensuring that every solution meets the highest standards. My experience in **Quality Assurance** and creating structured **Test Cases** stems from a belief that great products require both beauty and reliability.
 
