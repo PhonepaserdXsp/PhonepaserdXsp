@@ -55,7 +55,7 @@ Information technology , savannakhet University
 # 🌐 Socials:
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/phonepaserd" target="_blank">
+  <a href="https://www.linkedin.com/in/phonepaserdxsp" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
   <a href="https://discord.com/users/phonepaserd_dev" target="_blank">
